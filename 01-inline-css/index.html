@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kacey's purple Reaver-inspired player and developer portfolio.">
+    <title>KACEY.exe | Player Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body style="margin:0;background:#090711;color:#f6f0ff;font-family:'Inter',sans-serif;line-height:1.6;overflow-x:hidden;">
+
+<div id="energy" style="position:fixed;inset:0;z-index:-3;background:radial-gradient(ellipse at 75% 20%,rgba(121,56,206,.26),transparent 38%),radial-gradient(ellipse at 15% 80%,rgba(71,34,130,.3),transparent 40%),linear-gradient(135deg,#090711,#151020 55%,#08070d);pointer-events:none;"></div>
+
+<div style="position:fixed;inset:0;z-index:-2;opacity:.18;pointer-events:none;background-image:linear-gradient(rgba(179,132,255,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(179,132,255,.09) 1px,transparent 1px);background-size:54px 54px;"></div>
+
+<div style="position:fixed;inset:0;z-index:5;opacity:.08;pointer-events:none;background:linear-gradient(transparent 50%,rgba(255,255,255,.04) 51%);background-size:100% 5px;"></div>
+
+<header style="position:sticky;top:0;z-index:20;background:rgba(9,7,17,.92);backdrop-filter:blur(16px);border-bottom:1px solid rgba(186,139,255,.22);">
+    <nav style="max-width:1180px;margin:auto;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;">
+        <a href="#home" style="display:flex;align-items:center;gap:12px;color:#f6f0ff;text-decoration:none;font-family:'Orbitron',sans-serif;font-weight:800;letter-spacing:2px;">
+            <span style="width:34px;height:34px;display:grid;place-items:center;border:1px solid #9b5cff;color:#e8dcff;box-shadow:0 0 18px #8b4be955;transform:rotate(45deg);">K</span>
+            <span>KACEY<span style="color:#9b5cff;">.EXE</span></span>
+        </a>
+
+        <button id="menuButton" type="button" aria-label="Toggle navigation" aria-expanded="false" style="display:none;background:transparent;border:1px solid rgba(186,139,255,.3);color:white;padding:8px 12px;font-size:20px;cursor:pointer;">☰</button>
+
+        <ul id="navigation" style="display:flex;align-items:center;gap:30px;list-style:none;margin:0;padding:0;">
+            <li><a href="#home" style="color:#c8bdd8;text-decoration:none;font-size:11px;font-weight:800;letter-spacing:1.5px;">HOME</a></li>
+            <li><a href="#about" style="color:#c8bdd8;text-decoration:none;font-size:11px;font-weight:800;letter-spacing:1.5px;">PROFILE</a></li>
+            <li><a href="#skills" style="color:#c8bdd8;text-decoration:none;font-size:11px;font-weight:800;letter-spacing:1.5px;">ARSENAL</a></li>
+            <li><a href="#projects" style="color:#c8bdd8;text-decoration:none;font-size:11px;font-weight:800;letter-spacing:1.5px;">PROJECTS</a></li>
+            <li><a href="#contact" style="color:white;text-decoration:none;font-size:11px;font-weight:800;letter-spacing:1.5px;padding:11px 17px;border:1px solid #9b5cff;">CONTACT ↗</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<section id="home" style="max-width:1180px;min-height:670px;margin:auto;padding:80px 28px 90px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;position:relative;">
+
+    <div data-reveal>
+        <p style="font-family:'Orbitron',sans-serif;font-size:10px;letter-spacing:2.2px;color:#b58aff;"><span style="color:#b78aff;">●</span> PLAYER PROFILE // DEVELOPER PORTFOLIO</p>
+
+        <p style="margin-top:35px;font-size:12px;letter-spacing:5px;color:#bdb0cf;">WELCOME! I AM</p>
+
+        <h1 style="font-family:'Orbitron',sans-serif;font-size:clamp(42px,6vw,76px);line-height:1.1;letter-spacing:-3px;margin:18px 0 24px;overflow-wrap:anywhere;">Karl Cajayon<span style="color:#9b5cff;">.</span></h1>
+
+        <p style="margin-top:12px;color:#a99bbd;font-size:13px;letter-spacing:3px;">ALSO KNOWN AS</p>
+
+        <h2 style="font-family:'Orbitron',sans-serif;font-size:clamp(35px,5vw,60px);color:#9b5cff;letter-spacing:3px;text-shadow:0 0 25px #9b5cff55;margin:5px 0 15px;">KACEY</h2>
+
+        <p style="max-width:520px;color:#a99bbd;font-size:15px;">I'm an IT student and aspiring Web Developer who enjoys building digital experiences, exploring technology, and transforming creative ideas into practical solutions.</p>
+
+        <div style="display:flex;gap:13px;flex-wrap:wrap;margin-top:32px;">
+            <a href="#projects" style="display:inline-flex;align-items:center;gap:18px;padding:14px 20px;background:linear-gradient(110deg,#8a48d8,#55249a);border:1px solid #9b5cff;color:white;text-decoration:none;font-size:10px;font-weight:800;letter-spacing:1.3px;box-shadow:0 0 24px #7c3bc544;">EXPLORE MY WORK ↗</a>
+            <a href="#about" style="display:inline-flex;align-items:center;padding:14px 20px;border:1px solid #9b5cff;color:#e8dcff;text-decoration:none;font-size:10px;font-weight:800;letter-spacing:1.3px;">VIEW PROFILE</a>
+        </div>
+
+        <div style="display:flex;gap:22px;flex-wrap:wrap;margin-top:48px;color:#81758f;font-size:9px;letter-spacing:1px;">
+            <span><b style="color:#b58aff;">01</b> ABOUT ME</span>
+            <span><b style="color:#b58aff;">02</b> MY JOURNEY</span>
+            <span><b style="color:#b58aff;">03</b> MY PROJECTS</span>
+            <span><b style="color:#b58aff;">04</b> CONTACT ME</span>
+        </div>
+    </div>
+
+    <div data-reveal style="height:440px;display:grid;place-items:center;position:relative;">
+        <div style="position:absolute;width:330px;height:390px;border:1px solid #a66aff55;border-radius:50%;transform:rotate(-25deg);box-shadow:0 0 60px #813ed522,inset 0 0 45px #813ed522;"></div>
+        <div id="orbitRing" style="position:absolute;width:250px;height:330px;border:1px dashed #a66aff55;border-radius:50%;"></div>
+
+        <div style="width:300px;height:380px;position:relative;z-index:2;padding:3px;background:#a66aff;clip-path:polygon(50% 0,91% 18%,82% 80%,50% 100%,18% 80%,9% 18%);filter:drop-shadow(0 0 25px #9b5cff88);">
+            <img src="assets/profile.png" alt="Kacey" style="width:100%;height:100%;display:block;object-fit:cover;object-position:center;">
+        </div>
+
+        <div style="position:absolute;top:55px;right:5px;padding:8px 12px;background:#171022;border:1px solid rgba(186,139,255,.22);font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:1.5px;color:#d6baff;">SYSTEM ONLINE</div>
+        <div style="position:absolute;bottom:50px;left:10px;padding:8px 12px;background:#171022;border:1px solid rgba(186,139,255,.22);font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:1.5px;color:#d6baff;">PURPLE // VOID</div>
+        <span style="position:absolute;top:100px;left:55px;color:#b98aff;font-size:25px;">✦</span>
+        <span style="position:absolute;right:65px;bottom:90px;color:#b98aff;font-size:25px;">✧</span>
+    </div>
+
+    <a href="#about" style="position:absolute;bottom:25px;left:28px;font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:2px;color:#9887aa;text-decoration:none;">SCROLL TO DECODE ↓</a>
+</section>
+
+<section id="about" style="max-width:1180px;margin:auto;padding:105px 28px;">
+
+    <div data-reveal style="margin-bottom:42px;">
+        <p style="font-family:'Orbitron',sans-serif;font-size:10px;letter-spacing:2.2px;color:#b58aff;">01 // PLAYER DATA</p>
+        <h2 style="font-family:'Orbitron',sans-serif;font-size:clamp(30px,5vw,54px);margin:13px 0;">BEHIND THE <span style="color:#9b5cff;">SCREEN</span></h2>
+        <p style="color:#a99bbd;font-size:14px;">A little about the person behind the profile.</p>
+    </div>
+
+    <div id="profileGrid" style="display:grid;grid-template-columns:.75fr 1.25fr;gap:55px;align-items:center;">
+
+        <article data-reveal style="padding:24px;background:linear-gradient(145deg,#1c1428,#100c18);border:1px solid rgba(186,139,255,.22);box-shadow:0 18px 55px #0005;max-width:380px;">
+            <div style="display:flex;justify-content:space-between;color:#a68ac7;font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:1px;">
+                <span>IDENTITY_CARD.sys</span>
+                <span style="color:#8d5bd0;">● ● ●</span>
+            </div>
+
+            <div style="margin:24px 0 18px;position:relative;">
+                <img src="assets/profile.png" alt="Kacey's Profile Picture" style="width:100%;height:180px;object-fit:cover;object-position:center;display:block;border:1px solid #9b5cff66;border-radius:4px;">
+                <span style="position:absolute;right:10px;bottom:10px;background:#8a48d8;padding:4px 9px;font-family:'Orbitron',sans-serif;font-size:9px;">LVL. 01</span>
+            </div>
+
+            <h3 style="font-family:'Orbitron',sans-serif;font-size:22px;letter-spacing:2px;">KACEY</h3>
+            <p style="font-size:9px;letter-spacing:1px;color:#a99bbd;margin:4px 0 20px;">BSIT STUDENT <span style="color:#9b5cff;">//</span> CREATIVE BUILDER</p>
+
+            <div style="display:flex;justify-content:space-between;padding:11px 0;border-top:1px solid rgba(186,139,255,.22);font-size:9px;letter-spacing:1px;color:#9385a6;">
+                <span>LOCATION</span><b style="color:#e8dcff;">PHILIPPINES</b>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:11px 0;border-top:1px solid rgba(186,139,255,.22);font-size:9px;letter-spacing:1px;color:#9385a6;">
+                <span>MAIN CLASS</span><b style="color:#e8dcff;">STUDENT / CREATOR</b>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:11px 0;border-top:1px solid rgba(186,139,255,.22);font-size:9px;letter-spacing:1px;color:#9385a6;">
+                <span>STATUS</span><b style="color:#b78aff;">● ONLINE</b>
+            </div>
+        </article>
+
+        <article data-reveal>
+            <p style="font-family:'Orbitron',sans-serif;font-size:10px;letter-spacing:2px;color:#b58aff;">THE STORY</p>
+            <h3 style="font-family:'Orbitron',sans-serif;font-size:clamp(23px,3vw,36px);margin:14px 0 20px;">CREATIVITY IS MY <span style="color:#9b5cff;">PLAYSTYLE.</span></h3>
+            <p style="font-size:14px;color:#a99bbd;margin-bottom:15px;">I'm Kacey, an Information Technology student who enjoys learning how websites and digital experiences are built. I like turning ideas into something people can explore and interact with.</p>
+            <p style="font-size:14px;color:#a99bbd;margin-bottom:15px;">Outside academics, I spend time with dance and creative projects. I enjoy working with a team, learning through practice, and finding ways to improve every time I create something.</p>
+
+            <div style="display:flex;gap:15px;align-items:center;padding:17px 20px;margin:25px 0;background:#1b1228;border-left:2px solid #9b5cff;">
+                <span style="font-family:Georgia,serif;font-size:50px;color:#9b5cff;line-height:1;">“</span>
+                <p style="font-size:13px;color:#e0d0f5;">ALWAYS LEARNING. ALWAYS CREATING. ALWAYS IMPROVING.</p>
+            </div>
+
+            <a href="#contact" style="font-family:'Orbitron',sans-serif;font-size:10px;font-weight:700;letter-spacing:1.5px;color:#c6a5f5;text-decoration:none;">LET'S CONNECT ↗</a>
+        </article>
+    </div>
+</section>
+
+<section id="skills" style="max-width:1180px;margin:auto;padding:105px 28px;">
+
+    <div data-reveal style="margin-bottom:42px;">
+        <p style="font-family:'Orbitron',sans-serif;font-size:10px;letter-spacing:2.2px;color:#b58aff;">02 // LOADOUT</p>
+        <h2 style="font-family:'Orbitron',sans-serif;font-size:clamp(30px,5vw,54px);margin:13px 0;">MY <span style="color:#9b5cff;">ARSENAL</span></h2>
+        <p style="color:#a99bbd;font-size:14px;">Tools and skills I'm learning and using in my projects.</p>
+    </div>
+
+    <div id="skillGrid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px;">
+
+        <article data-reveal style="padding:24px 20px;background:linear-gradient(145deg,#1b1427,#100c18);border:1px solid rgba(186,139,255,.22);">
+            <span style="font-size:28px;color:#bd93ff;">⌘</span>
+            <h3 style="font-family:'Orbitron',sans-serif;font-size:15px;margin:14px 0 8px;">HTML5</h3>
+            <p style="min-height:62px;color:#a99bbd;font-size:12px;">Building the structure and content of web pages.</p>
+            <div style="height:4px;background:#332641;margin:18px 0 12px;"><div style="width:78%;height:100%;background:#9b5cff;"></div></div>
+            <small style="font-size:8px;letter-spacing:1px;color:#9886ad;">INTERMEDIATE</small>
+        </article>
+
+        <article data-reveal style="padding:24px 20px;background:linear-gradient(145deg,#1b1427,#100c18);border:1px solid rgba(186,139,255,.22);">
+            <span style="font-size:28px;color:#bd93ff;">✦</span>
+            <h3 style="font-family:'Orbitron',sans-serif;font-size:15px;margin:14px 0 8px;">CSS3</h3>
+            <p style="min-height:62px;color:#a99bbd;font-size:12px;">Styling layouts, colors, responsive pages, and motion.</p>
+            <div style="height:4px;background:#332641;margin:18px 0 12px;"><div style="width:72%;height:100%;background:#9b5cff;"></div></div>
+            <small style="font-size:8px;letter-spacing:1px;color:#9886ad;">DEVELOPING</small>
+        </article>
+
+        <article data-reveal style="padding:24px 20px;background:linear-gradient(145deg,#1b1427,#100c18);border:1px solid rgba(186,139,255,.22);">
+            <span style="font-size:28px;color:#bd93ff;">⟨/⟩</span>
+            <h3 style="font-family:'Orbitron',sans-serif;font-size:15px;margin:14px 0 8px;">JAVASCRIPT</h3>
+            <p style="min-height:62px;color:#a99bbd;font-size:12px;">Adding interaction and dynamic behavior to websites.</p>
+            <div style="height:4px;background:#332641;margin:18px 0 12px;"><div style="width:55%;height:100%;background:#9b5cff;"></div></div>
+            <small style="font-size:8px;letter-spacing:1px;color:#9886ad;">DEVELOPING</small>
+        </article>
+
+        <article data-reveal style="padding:24px 20px;background:linear-gradient(145deg,#1b1427,#100c18);border:1px solid rgba(186,139,255,.22);">
+            <span style="font-size:28px;color:#bd93ff;">▤</span>
+            <h3 style="font-family:'Orbitron',sans-serif;font-size:15px;margin:14px 0 8px;">MYSQL</h3>
+            <p style="min-height:62px;color:#a99bbd;font-size:12px;">Managing databases, writing queries, and working with structured data.</p>
+            <div style="height:4px;background:#332641;margin:18px 0 12px;"><div style="width:50%;height:100%;background:#9b5cff;"></div></div>
+            <small style="font-size:8px;letter-spacing:1px;color:#9886ad;">INTERMEDIATE</small>
+        </article>
+    </div>
+
+    <p style="margin-top:18px;font-size:8px;letter-spacing:1px;color:#9886ad;">Currently developing my skills and knowledge through hands-on projects, continuous learning, and practical experience.</p>
+</section>
+
+<section id="projects" style="max-width:1180px;margin:auto;padding:105px 28px;">
+
+    <div data-reveal style="margin-bottom:42px;">
+        <p style="font-family:'Orbitron',sans-serif;font-size:10px;letter-spacing:2.2px;color:#b58aff;">03 // MISSION LOG</p>
+        <h2 style="font-family:'Orbitron',sans-serif;font-size:clamp(30px,5vw,54px);margin:13px 0;">SELECTED <span style="color:#9b5cff;">PROJECTS</span></h2>
+        <p style="color:#a99bbd;font-size:14px;">A few works and learning projects from my web development journey.</p>
+    </div>
+
+    <div id="projectGrid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px;">
+
+        <a data-project href="https://kacey-zx.github.io/WEBPROG_Lab2/" target="_blank" rel="noopener noreferrer" style="display:block;overflow:hidden;background:#151020;border:1px solid rgba(186,139,255,.22);color:inherit;text-decoration:none;transition:transform .3s,border-color .3s;">
+            <div style="width:100%;aspect-ratio:1899 / 740;overflow:hidden;background:#171329;">
+                <img src="assets/sigla.png" alt="SIGLA SET DAYS 2026 website" style="width:100%;height:100%;display:block;object-fit:cover;object-position:center;">
+            </div>
+            <div style="padding:21px;">
+                <small style="font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:1.3px;color:#a98acb;">WEB DEVELOPMENT</small>
+                <h3 style="font-family:'Orbitron',sans-serif;font-size:14px;margin:7px 0 12px;">SIGLA <span style="float:right;color:#c69cff;">↗</span></h3>
+                <p style="font-size:12px;color:#a99bbd;margin:12px 0 17px;">A web development project focusing on webpage layout, design, and proper use of HTML and CSS.</p>
+                <div style="display:flex;gap:7px;flex-wrap:wrap;">
+                    <span style="padding:5px 8px;border:1px solid rgba(186,139,255,.22);font-family:'Orbitron',sans-serif;font-size:8px;color:#c5a7e8;">Event</span>
+                    <span style="padding:5px 8px;border:1px solid rgba(186,139,255,.22);font-family:'Orbitron',sans-serif;font-size:8px;color:#c5a7e8;">Information</span>
+                    <span style="padding:5px 8px;border:1px solid rgba(186,139,255,.22);font-family:'Orbitron',sans-serif;font-size:8px;color:#c5a7e8;">Website</span>
+                </div>
+            </div>
+        </a>
+
+        <a data-project href="https://kacey-zx.github.io/VibeX/" target="_blank" rel="noopener noreferrer" style="display:block;overflow:hidden;background:#151020;border:1px solid rgba(186,139,255,.22);color:inherit;text-decoration:none;transition:transform .3s,border-color .3s;">
+            <div style="width:100%;aspect-ratio:1899 / 740;overflow:hidden;background:#171329;">
+                <img src="assets/vibex.png" alt="VibeX website" style="width:100%;height:100%;display:block;object-fit:cover;object-position:center;">
+            </div>
+            <div style="padding:21px;">
+                <small style="font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:1.3px;color:#a98acb;">WIRELESS TECHNOLOGY</small>
+                <h3 style="font-family:'Orbitron',sans-serif;font-size:14px;margin:7px 0 12px;">VIBEX <span style="float:right;color:#c69cff;">↗</span></h3>
+                <p style="font-size:12px;color:#a99bbd;margin:12px 0 17px;">Exploring wireless technology and creating innovative ways to connect through digital solutions.</p>
+                <div style="display:flex;gap:7px;flex-wrap:wrap;">
+                    <span style="padding:5px 8px;border:1px solid rgba(186,139,255,.22);font-family:'Orbitron',sans-serif;font-size:8px;color:#c5a7e8;">Online</span>
+                    <span style="padding:5px 8px;border:1px solid rgba(186,139,255,.22);font-family:'Orbitron',sans-serif;font-size:8px;color:#c5a7e8;">Shopping</span>
+                    <span style="padding:5px 8px;border:1px solid rgba(186,139,255,.22);font-family:'Orbitron',sans-serif;font-size:8px;color:#c5a7e8;">Website</span>
+                </div>
+            </div>
+        </a>
+
+        <a data-project href="https://kacey-zx.github.io/kc-dance-studios/" target="_blank" rel="noopener noreferrer" style="display:block;overflow:hidden;background:#151020;border:1px solid rgba(186,139,255,.22);color:inherit;text-decoration:none;transition:transform .3s,border-color .3s;">
+            <div style="width:100%;aspect-ratio:1899 / 740;overflow:hidden;background:#171329;">
+                <img src="assets/kcds.png" alt="KC Dance Studios website" style="width:100%;height:100%;display:block;object-fit:cover;object-position:center;">
+            </div>
+            <div style="padding:21px;">
+                <small style="font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:1.3px;color:#a98acb;">WEB DEVELOPMENT</small>
+                <h3 style="font-family:'Orbitron',sans-serif;font-size:14px;margin:7px 0 12px;">KC DANCE STUDIOS <span style="float:right;color:#c69cff;">↗</span></h3>
+                <p style="font-size:12px;color:#a99bbd;margin:12px 0 17px;">A dance studio website showcasing dance programs, creative movement, and studio information.</p>
+                <div style="display:flex;gap:7px;flex-wrap:wrap;">
+                    <span style="padding:5px 8px;border:1px solid rgba(186,139,255,.22);font-family:'Orbitron',sans-serif;font-size:8px;color:#c5a7e8;">Dance</span>
+                    <span style="padding:5px 8px;border:1px solid rgba(186,139,255,.22);font-family:'Orbitron',sans-serif;font-size:8px;color:#c5a7e8;">Class</span>
+                    <span style="padding:5px 8px;border:1px solid rgba(186,139,255,.22);font-family:'Orbitron',sans-serif;font-size:8px;color:#c5a7e8;">Registration</span>
+                </div>
+            </div>
+        </a>
+
+    </div>
+</section>
+
+<section id="contact" style="max-width:1180px;margin:auto;padding:75px 28px 100px;">
+
+    <div id="contactPanel" data-reveal style="display:grid;grid-template-columns:1fr .8fr;gap:60px;padding:48px;background:linear-gradient(125deg,#211431,#100c18);border:1px solid #a66aff55;box-shadow:0 20px 65px #0005;">
+
+        <div>
+            <p style="font-family:'Orbitron',sans-serif;font-size:10px;letter-spacing:2px;color:#b58aff;">04 // OPEN CHANNEL</p>
+            <h2 style="font-family:'Orbitron',sans-serif;font-size:clamp(35px,5vw,58px);line-height:1.15;margin:18px 0;">LET'S BUILD<br><span style="color:#9b5cff;">SOMETHING.</span></h2>
+            <p style="color:#a99bbd;font-size:14px;max-width:570px;">Have a project idea, collaboration, or just want to connect? Send a message.</p>
+            <div style="display:flex;gap:20px;margin-top:30px;">
+                <a href="mailto:cajayonkjj@students.nu-fairview.edu.ph" style="font-family:'Orbitron',sans-serif;font-size:10px;letter-spacing:1px;color:#c9a8f5;border-bottom:1px solid #8c54c8;padding-bottom:5px;text-decoration:none;">EMAIL ↗</a>
+            </div>
+        </div>
+
+        <form id="contactForm" style="display:flex;flex-direction:column;gap:9px;">
+            <label for="visitorName" style="font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:1.4px;color:#c1a4e4;margin-top:8px;">YOUR NAME</label>
+            <input id="visitorName" type="text" placeholder="Enter your name" required style="width:100%;padding:12px 13px;background:#0c0912;border:1px solid #453158;color:white;outline:none;font-family:'Inter',sans-serif;font-size:12px;box-sizing:border-box;">
+
+            <label for="visitorEmail" style="font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:1.4px;color:#c1a4e4;margin-top:8px;">YOUR EMAIL</label>
+            <input id="visitorEmail" type="email" placeholder="Enter your email" required style="width:100%;padding:12px 13px;background:#0c0912;border:1px solid #453158;color:white;outline:none;font-family:'Inter',sans-serif;font-size:12px;box-sizing:border-box;">
+
+            <label for="visitorMessage" style="font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:1.4px;color:#c1a4e4;margin-top:8px;">MESSAGE</label>
+            <textarea id="visitorMessage" rows="4" placeholder="Type your message..." required style="width:100%;padding:12px 13px;background:#0c0912;border:1px solid #453158;color:white;outline:none;resize:vertical;font-family:'Inter',sans-serif;font-size:12px;box-sizing:border-box;"></textarea>
+
+            <button type="submit" style="margin-top:12px;padding:14px 20px;background:linear-gradient(110deg,#8a48d8,#55249a);border:1px solid #9b5cff;color:white;font-size:10px;font-weight:800;letter-spacing:1.3px;cursor:pointer;">SEND MESSAGE ↗</button>
+
+            <p id="formStatus" aria-live="polite" style="font-size:11px;color:#c8aaff;min-height:18px;"></p>
+        </form>
+    </div>
+</section>
+
+</main>
+
+<footer style="max-width:1180px;margin:auto;padding:25px 28px;border-top:1px solid rgba(186,139,255,.22);display:flex;align-items:center;justify-content:space-between;gap:15px;">
+    <a href="#home" style="display:flex;align-items:center;gap:10px;font-family:'Orbitron',sans-serif;font-size:15px;font-weight:700;letter-spacing:2px;color:#f6f0ff;text-decoration:none;">
+        <span style="width:30px;height:30px;display:grid;place-items:center;border:1px solid #9b5cff;color:#e8dcff;">K</span>
+        <span>KACEY<span style="color:#9b5cff;">.EXE</span></span>
+    </a>
+
+    <p style="font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:1px;color:#9687a8;">DESIGNED WITH CURIOSITY // <span id="year"></span></p>
+
+    <a href="#home" style="font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:1px;color:#9687a8;text-decoration:none;">BACK TO TOP ↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

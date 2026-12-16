@@ -1,0 +1,691 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KACEY | Personal Portfolio</title>
+
+    <style>
+      :root {
+        --bg: #090711;
+        --panel: #151020;
+        --panel2: #1d142b;
+        --purple: #9b5cff;
+        --light-purple: #c49aff;
+        --white: #f5f0ff;
+        --muted: #aaa0bb;
+        --border: rgba(155, 92, 255, 0.25);
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+      }
+
+      body {
+        background: var(--bg);
+        color: var(--white);
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      img {
+        max-width: 100%;
+        display: block;
+      }
+
+      header {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        z-index: 1000;
+        background: rgba(9, 7, 17, 0.92);
+        border-bottom: 1px solid var(--border);
+        backdrop-filter: blur(15px);
+      }
+
+      .navbar {
+        max-width: 1200px;
+        margin: auto;
+        padding: 18px 6%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .logo {
+        color: var(--purple);
+        font-size: 25px;
+        font-weight: 900;
+        letter-spacing: 3px;
+        text-shadow: 0 0 15px var(--purple);
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 28px;
+        list-style: none;
+      }
+
+      .nav-links a {
+        color: var(--muted);
+        font-size: 14px;
+        transition: 0.3s;
+      }
+
+      .nav-links a:hover {
+        color: var(--light-purple);
+      }
+
+      .menu-toggle {
+        display: none;
+        color: var(--white);
+        background: none;
+        border: none;
+        font-size: 26px;
+        cursor: pointer;
+      }
+
+      section {
+        padding: 110px 8%;
+        scroll-margin-top: 65px;
+      }
+
+      .container {
+        max-width: 1100px;
+        margin: auto;
+      }
+
+      .section-title {
+        font-size: 35px;
+        margin-bottom: 35px;
+        color: var(--white);
+      }
+
+      .section-title span {
+        color: var(--purple);
+      }
+
+      .hero {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        padding-top: 130px;
+      }
+
+      .hero-content {
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        align-items: center;
+        gap: 60px;
+      }
+
+      .hero-text .intro {
+        color: var(--purple);
+        font-weight: bold;
+        letter-spacing: 3px;
+        font-size: 13px;
+      }
+
+      .hero-text h1 {
+        font-size: clamp(42px, 7vw, 75px);
+        line-height: 1.1;
+        margin: 15px 0;
+      }
+
+      .hero-text h1 span {
+        color: var(--purple);
+        text-shadow: 0 0 25px rgba(155, 92, 255, 0.5);
+      }
+
+      .hero-text h2 {
+        font-size: 22px;
+        color: var(--light-purple);
+        margin-bottom: 18px;
+      }
+
+      .hero-text p {
+        color: var(--muted);
+        max-width: 550px;
+        margin-bottom: 28px;
+      }
+
+      .hero-buttons {
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap;
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 12px 25px;
+        border: 1px solid var(--purple);
+        border-radius: 5px;
+        color: var(--white);
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      .btn.primary {
+        background: var(--purple);
+        box-shadow: 0 0 20px rgba(155, 92, 255, 0.3);
+      }
+
+      .btn:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 0 25px rgba(155, 92, 255, 0.5);
+      }
+
+      .hero-image {
+        display: flex;
+        justify-content: center;
+      }
+
+      .hero-image img {
+        width: 330px;
+        height: 420px;
+        object-fit: cover;
+        border-radius: 12px;
+        border: 2px solid var(--purple);
+        box-shadow: 0 0 35px rgba(155, 92, 255, 0.3);
+      }
+
+      .about-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+      }
+
+      .about-card,
+      .skill-card,
+      .project-card,
+      .contact-card {
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 28px;
+        transition: 0.3s;
+      }
+
+      .about-card:hover,
+      .skill-card:hover,
+      .project-card:hover,
+      .contact-card:hover {
+        border-color: var(--purple);
+        transform: translateY(-5px);
+        box-shadow: 0 0 25px rgba(155, 92, 255, 0.12);
+      }
+
+      .about-card h3,
+      .skill-card h3,
+      .project-card h3 {
+        color: var(--light-purple);
+        margin-bottom: 15px;
+      }
+
+      .about-card p {
+        color: var(--muted);
+      }
+
+      .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 22px;
+      }
+
+      .skill-item {
+        margin-bottom: 20px;
+      }
+
+      .skill-info {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 8px;
+      }
+
+      .skill-info span:last-child {
+        color: var(--light-purple);
+      }
+
+      .skill-track {
+        width: 100%;
+        height: 9px;
+        background: #30243f;
+        border-radius: 20px;
+        overflow: hidden;
+      }
+
+      .skill-fill {
+        height: 100%;
+        background: linear-gradient(90deg, #7135d9, #c49aff);
+        border-radius: 20px;
+      }
+
+      .skill-html {
+        width: 78%;
+      }
+      .skill-css {
+        width: 72%;
+      }
+      .skill-js {
+        width: 65%;
+      }
+      .skill-mysql {
+        width: 50%;
+      }
+
+      .projects-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+      }
+
+      .project-card {
+        overflow: hidden;
+      }
+
+      .project-card img {
+        width: 100%;
+        height: 210px;
+        object-fit: cover;
+        border-radius: 8px;
+        margin-bottom: 20px;
+      }
+
+      .project-card p {
+        color: var(--muted);
+        margin-bottom: 18px;
+      }
+
+      .project-link {
+        color: var(--light-purple);
+        font-weight: bold;
+      }
+
+      .project-link:hover {
+        color: var(--white);
+      }
+
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+      }
+
+      .contact-card p {
+        color: var(--muted);
+        margin-bottom: 12px;
+        overflow-wrap: anywhere;
+      }
+
+      .contact-card a {
+        color: var(--light-purple);
+      }
+
+      .contact-form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .contact-form input,
+      .contact-form textarea {
+        width: 100%;
+        padding: 14px;
+        background: var(--panel2);
+        color: var(--white);
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        font-family: inherit;
+        outline: none;
+      }
+
+      .contact-form input:focus,
+      .contact-form textarea:focus {
+        border-color: var(--purple);
+      }
+
+      .contact-form textarea {
+        min-height: 130px;
+        resize: vertical;
+      }
+
+      .contact-form button {
+        cursor: pointer;
+        font-size: 14px;
+        font-family: inherit;
+      }
+
+      footer {
+        padding: 30px 8%;
+        text-align: center;
+        border-top: 1px solid var(--border);
+        color: var(--muted);
+      }
+
+      footer .logo {
+        display: inline-block;
+        margin-bottom: 10px;
+      }
+
+      .reveal {
+        opacity: 0;
+        transform: translateY(25px);
+        transition:
+          opacity 0.7s ease,
+          transform 0.7s ease;
+      }
+
+      .reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      @media (max-width: 768px) {
+        .menu-toggle {
+          display: block;
+        }
+
+        .nav-links {
+          display: none;
+          position: absolute;
+          top: 70px;
+          left: 0;
+          width: 100%;
+          padding: 25px;
+          flex-direction: column;
+          background: var(--panel);
+          border-bottom: 1px solid var(--border);
+          text-align: center;
+        }
+
+        .nav-links.active {
+          display: flex;
+        }
+
+        .hero-content,
+        .about-grid,
+        .skills-grid,
+        .projects-grid,
+        .contact-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .hero {
+          padding-top: 120px;
+          text-align: center;
+        }
+
+        .hero-text p {
+          margin-left: auto;
+          margin-right: auto;
+        }
+
+        .hero-buttons {
+          justify-content: center;
+        }
+
+        .hero-image img {
+          width: 260px;
+          height: 330px;
+        }
+
+        section {
+          padding: 90px 7%;
+        }
+
+        .section-title {
+          font-size: 29px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar">
+        <a href="#home" class="logo">KACEY</a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation"
+        >
+          ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-content">
+          <div class="hero-text reveal">
+            <p class="intro">WELCOME TO MY PORTFOLIO</p>
+            <h1>Hi, I'm <span>Kacey.</span></h1>
+            <h2>IT Student & Aspiring Developer</h2>
+            <p>
+              I am an Information Technology student who enjoys exploring
+              technology, creating digital experiences, and learning new skills
+              through projects and creativity.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="#projects" class="btn primary">View My Work</a>
+              <a href="#contact" class="btn">Contact Me</a>
+            </div>
+          </div>
+
+          <div class="hero-image reveal">
+            <img src="../assets/profile.png" alt="Kacey's profile photo" />
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="container">
+          <h2 class="section-title reveal">About <span>Me</span></h2>
+
+          <div class="about-grid">
+            <div class="about-card reveal">
+              <h3>Who I Am</h3>
+              <p>
+                I am an IT student interested in web development, technology,
+                and digital design. I enjoy learning how websites and
+                applications work and finding ways to improve my skills through
+                hands-on activities.
+              </p>
+            </div>
+
+            <div class="about-card reveal">
+              <h3>What I Do</h3>
+              <p>
+                I work on academic and personal projects that allow me to
+                practice programming, design, and problem-solving. I aim to
+                create useful and visually engaging digital experiences while
+                continuously improving.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="container">
+          <h2 class="section-title reveal">My <span>Skills</span></h2>
+
+          <div class="skills-grid">
+            <div class="skill-card reveal">
+              <h3>Technical Skills</h3>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>HTML</span>
+                  <span>78%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill skill-html"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>CSS</span>
+                  <span>72%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill skill-css"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>JavaScript</span>
+                  <span>65%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill skill-js"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>MySQL</span>
+                  <span>50%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill skill-mysql"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="skill-card reveal">
+              <h3>Other Skills</h3>
+              <p>
+                Web Design<br />
+                Basic Programming<br />
+                Problem-Solving<br />
+                Team Collaboration<br />
+                Creative Thinking<br />
+                Continuous Learning
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="container">
+          <h2 class="section-title reveal">Featured <span>Projects</span></h2>
+
+          <div class="projects-grid">
+            <div class="project-card reveal">
+              <img src="../assets/project1.png" alt="VIBEX project preview" />
+              <h3>VIBEX</h3>
+              <p>
+                A wireless products website concept featuring product displays
+                and a modern shopping interface.
+              </p>
+              <a
+                href="https://github.com/kacey-zx/UI-UX-Groupings"
+                class="project-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View Project →
+              </a>
+            </div>
+
+            <div class="project-card reveal">
+              <img
+                src="../assets/project2.png"
+                alt="Dance studio website preview"
+              />
+              <h3>KC Dance Studios</h3>
+              <p>
+                A dance class registration website where users can explore
+                classes and submit their booking details.
+              </p>
+              <a
+                href="https://github.com/kacey-zx/kc-dance-studios"
+                class="project-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View Project →
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="container">
+          <h2 class="section-title reveal">Get In <span>Touch</span></h2>
+
+          <div class="contact-grid">
+            <div class="contact-card reveal">
+              <h3>Let's Connect</h3>
+              <p>Have a question or want to collaborate?</p>
+              <p>
+                Email:
+                <a href="mailto:cajayonkjj@students.nu-fairview.edu.ph">
+                  cajayonkjj@students.nu-fairview.edu.ph
+                </a>
+              </p>
+              <p>
+                GitHub:
+                <a
+                  href="https://github.com/kacey-zx"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  github.com/kacey-zx
+                </a>
+              </p>
+            </div>
+
+            <div class="contact-card reveal">
+              <form class="contact-form" id="contactForm">
+                <input type="text" id="name" placeholder="Your Name" required />
+                <input
+                  type="email"
+                  id="email"
+                  placeholder="Your Email"
+                  required
+                />
+                <textarea
+                  id="message"
+                  placeholder="Your Message"
+                  required
+                ></textarea>
+                <button type="submit" class="btn primary">Send Message</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a href="#home" class="logo">KACEY</a>
+      <p>© 2026 Kacey. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
